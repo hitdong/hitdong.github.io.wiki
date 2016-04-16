@@ -25,3 +25,6 @@ Hi someone! You've successfully authenticated, but GitHub does not provide shell
 
 8. 获取到本地但不合并  
 `git fetch git@github.com:hitdong/hitdong.github.io.wiki.git wiki`  
+
+9. 提交到远程
+`git push -u origin master'
