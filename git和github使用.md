@@ -21,10 +21,10 @@ Hi someone! You've successfully authenticated, but GitHub does not provide shell
 `git clone git@github.com:hitdong/hitdong.github.io.git`  
 
 7. 同步wiki到本地  
-`git clone git@github.com:hitdong/hitdong.github.io.wiki.git wiki`  
+`git clone git@github.com:hitdong/hitdong.github.io.wiki.git`  
 
 8. 获取到本地但不合并  
-`git fetch git@github.com:hitdong/hitdong.github.io.wiki.git wiki`  
+`git fetch git@github.com:hitdong/hitdong.github.io.wiki.git`  
 
 9. 提交到远程
 `git push -u origin master'
