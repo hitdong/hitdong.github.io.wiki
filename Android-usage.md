@@ -15,3 +15,14 @@ For example, following command plays clip in /data/local/tests/ directory.
  
 2) Restart the board with Ethernet connected to port (trial and error to find out which port works)
   (You can check using browser)
+
+#Flash the u-boot and SPL into the QSPI and reboot.  
+`sudo ./fastboot oem spi`
+`sudo ./fastboot flash xloader <path to built MLO>`
+`sudo ./fastboot flash bootloader <path to built u-boot.img>`
+`sudo ./fastboot reboot`
+#Enter fastboot on the device and flash IPU1 binary, zImage and dtb into eMMC and reboot.  
+`sudo ./fastboot flash ipu <mydroid>/hardware/ti/ipc/dra7-ipu1-fw.xem4`
+`sudo ./fastboot flash environment <path to built dra7-evm.dtb>`
+`sudo ./fastboot flash zImage <path to built zImage>`
+`sudo ./fastboot reboot`
