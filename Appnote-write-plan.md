@@ -23,4 +23,9 @@ boot dra7xx from eMMC without uart and sd card.
 partition type select: MBR/GPT
 How to put MLO FAT32 or RAW?
 
+## Robust RVC  
+feature
+software partition: what MLO do, what M4 do?
+How to customize for customer?
+
  
