@@ -1,0 +1,22 @@
+## Appnote write plan for 2016
+### 1. VIP driver support and debug
+1. video capture typical application block diagram
+* analog camera  
+* cvbs + video decoder + VIP port + display  
+* video decoder driver  
+* VIP port configuration  
+* implement in VIP driver  
+* test capture, vpe and display    
+* Common debug issue  
+1. source width and height is '0'  
+2. source width and height is not '0' and did not match input width/height from video decoder  
+*digital camera
+ 
+## eMMC boot support 
+1. DFU for eMMC only  
+boot dra7xx from eMMC without uart and sd card.
+2. eMMC boot sequence
+partition type select: MBR/GPT
+How to put MLO FAT32 or RAW?
+
+ 
