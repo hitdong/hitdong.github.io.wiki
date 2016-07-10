@@ -1,5 +1,6 @@
 ## Appnote write plan for 2016
 ### 1. VIP driver support and debug
+logic: how to use, how to implement, and frequent issue debug.
 1. video capture typical application block diagram
 * analog camera  
 * cvbs + video decoder + VIP port + display  
