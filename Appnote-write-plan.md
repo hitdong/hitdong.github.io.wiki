@@ -5,7 +5,9 @@
 * cvbs + video decoder + VIP port + display  
 * video decoder driver  
 * VIP port configuration  
-* implement in VIP driver  
+* implement in VIP driver 
+how tvp5158 works in kernel
+how vip setting works in kernel
 * test capture, vpe and display    
 * Common debug issue  
 1. source width and height is '0'  
