@@ -3,7 +3,8 @@
 1. video capture typical application block diagram
 * analog camera  
 * cvbs + video decoder + VIP port + display  
-* video decoder driver  
+* video decoder driver 
+* VIP block diagram 
 * VIP port configuration  
 * implement in VIP driver 
 how tvp5158 works in kernel
